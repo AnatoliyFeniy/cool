@@ -1,0 +1,40 @@
+.sec3-wrap{
+    width: 1450px;
+    height: 401px;
+    margin-top: 74px;
+    gap: 60px;
+    img{
+        width: 15px;
+        height: 25px;
+        margin-top: 175px;
+    }
+    
+}
+.sec3-cards{
+    gap: 20px;
+    .card{
+        background-image: url(/images/Rectangle\ 38.png);
+        width: 310px;
+        height: 400px;
+        h2{
+            padding-left: 20px;
+            color: $white;
+            @include text(700,24px,140%)
+        }
+        p{
+            margin-top: 287px;
+            padding-left: 20px;
+            color: $white;
+            @include text(700,16px,130%)
+        }
+         &:nth-child(2) {
+            background-image: url(/images/Rectangle\ 39.png);
+        }
+        &:nth-child(3) {
+            background-image: url(/images/Rectangle\ 40.png);
+        }
+        &:nth-child(4) {
+            background-image: url(/images/Rectangle\ 41.png);
+        }
+    }
+}

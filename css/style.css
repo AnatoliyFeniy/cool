@@ -1,0 +1,258 @@
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.flex {
+  display: flex;
+}
+
+.header-wrap {
+  width: 100%;
+  height: 150px;
+}
+
+.hpart1 {
+  height: 100px;
+}
+
+.header-menu1 {
+  gap: 30px;
+  margin-top: 41px;
+  margin-left: 150px;
+}
+.header-menu1 .header-items1 a {
+  color: #736A6A;
+  font-family: "Inder", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 130%;
+}
+.header-menu1 .header-items1 span {
+  color: #121212;
+}
+
+.header-logo {
+  margin-left: 320px;
+  width: 110px;
+  height: 30px;
+  margin-top: 34px;
+}
+
+.header-buttons {
+  display: flex;
+  width: 171px;
+  height: 30px;
+  margin-left: 460px;
+  gap: 20px;
+  margin-top: 37px;
+}
+
+.hpart2 {
+  background-color: #121212;
+  height: 50px;
+}
+.hpart2 .header-menu2 {
+  gap: 62px;
+  padding-top: 6px;
+  justify-content: center;
+}
+.hpart2 .header-menu2 .header-items2 a {
+  color: #F5F5F5;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 130%;
+}
+
+.sec1-wrap {
+  width: 100%;
+  height: 850px;
+  background-image: url(/images/Rectangle\ 31.png);
+}
+.sec1-wrap div {
+  padding-top: 623px;
+  margin-left: 587px;
+}
+.sec1-wrap div h1 {
+  color: #F5F5F5;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 130%;
+}
+.sec1-wrap div a {
+  border-bottom: 1px solid white;
+  margin-left: 119px;
+  color: #F5F5F5;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 130%;
+}
+
+.sec2-wrap {
+  width: 1450px;
+  height: 120px;
+  margin-top: 90px;
+  margin-left: 0px;
+}
+.sec2-wrap img {
+  margin-left: 30px;
+}
+.sec2-wrap .arrow {
+  margin-bottom: 52px;
+}
+
+.sec3-wrap {
+  width: 1450px;
+  height: 401px;
+  margin-top: 74px;
+  gap: 60px;
+}
+.sec3-wrap img {
+  width: 15px;
+  height: 25px;
+  margin-top: 175px;
+}
+
+.sec3-cards {
+  gap: 20px;
+}
+.sec3-cards .card {
+  background-image: url(/images/Rectangle\ 38.png);
+  width: 310px;
+  height: 400px;
+}
+.sec3-cards .card h2 {
+  padding-left: 20px;
+  color: #F5F5F5;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 140%;
+}
+.sec3-cards .card p {
+  margin-top: 287px;
+  padding-left: 20px;
+  color: #F5F5F5;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 130%;
+}
+.sec3-cards .card:nth-child(2) {
+  background-image: url(/images/Rectangle\ 39.png);
+}
+.sec3-cards .card:nth-child(3) {
+  background-image: url(/images/Rectangle\ 40.png);
+}
+.sec3-cards .card:nth-child(4) {
+  background-image: url(/images/Rectangle\ 41.png);
+}
+
+.sec4-wrap {
+  height: 543px;
+  width: 1450px;
+  margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+  gap: 63px;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 130%;
+}
+.title h2 {
+  color: #736A6A;
+}
+.title span {
+  color: #121212;
+}
+
+.sec4-info {
+  position: relative;
+}
+.sec4-info .arrow {
+  width: 15px;
+  height: 25px;
+  margin-top: 240px;
+}
+.sec4-info .arrow:nth-child(1) {
+  position: absolute;
+  right: 1360px;
+}
+.sec4-info .arrow:nth-child(3) {
+  position: absolute;
+  left: 1360px;
+}
+
+.sec4-cards {
+  gap: 20px;
+  margin-top: 45px;
+}
+.sec4-cards .card2 {
+  background-image: url(/images/Rectangle\ 44.png);
+  width: 310px;
+  height: 400px;
+}
+.sec4-cards .card2 img {
+  padding-left: 260px;
+  padding-top: 20px;
+}
+.sec4-cards .card2 .txt {
+  margin-top: 355px;
+  color: #121212;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 130%;
+}
+.sec4-cards .card2 .price {
+  padding-left: 222px;
+  color: #121212;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 125%;
+}
+.sec4-cards .card2:nth-child(2) {
+  background-image: url(/images/Rectangle\ 45.png);
+}
+.sec4-cards .card2:nth-child(3) {
+  background-image: url(/images/Rectangle\ 46.png);
+}
+.sec4-cards .card2:nth-child(4) {
+  background-image: url(/images/Rectangle\ 47.png);
+}
+
+.footer-wrap {
+  width: 100%;
+  height: 249px;
+  margin-top: 100px;
+  background-color: #DED9D9;
+  gap: 97px;
+}
+.footer-wrap .ft-logo {
+  width: 110px;
+  height: 32px;
+  padding-top: 99px;
+  padding-left: 150px;
+}
+
+.column p {
+  color: #736A6A;
+}
+
+.ft-social-wrap .ft-social {
+  gap: 15px;
+}
+.ft-social-wrap .ft-social .social {
+  width: 25px;
+  height: 25px;
+}
